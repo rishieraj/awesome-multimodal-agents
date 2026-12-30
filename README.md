@@ -711,6 +711,7 @@ Research trajectories highlighted by the survey (§11):
 | AITW | Mobile device control | Step and episode accuracy | [Android in the Wild: A Large-Scale Dataset for Android Device Control](https://arxiv.org/abs/2307.10088) |
 | ScreenSpot-Pro | GUI grounding | Element grounding accuracy | [ScreenSpot-Pro: GUI Grounding for Professional High-Resolution Computer Use](https://arxiv.org/abs/2504.07981) |
 | VideoGUI | GUI automation | Instructional-video task success | [VideoGUI: A Benchmark for GUI Automation from Instructional Videos](https://arxiv.org/abs/2406.10227) |
+| TickCUA Boards | Computer use | Both alert orders correct within 600 ms of button enablement | [TickCUA: A Real-Time Computer-Use Agent with 0.2M Parameters](https://arxiv.org/abs/2612.44286) |
 | EgoSchema | Long-form video | Multiple-choice accuracy | [EgoSchema: A Diagnostic Benchmark for Very Long-form Video Language Understanding](https://arxiv.org/abs/2308.09126) |
 | Video-MME | Long-form video | Multimodal QA accuracy | [Video-MME: The First-Ever Comprehensive Evaluation Benchmark of Multi-modal LLMs in Video Analysis](https://arxiv.org/abs/2405.21075) |
 | MLVU | Long-form video | Multi-task long-video accuracy | [MLVU: Benchmarking Multi-task Long Video Understanding](https://arxiv.org/abs/2406.04264) |
@@ -744,6 +745,7 @@ Datasets used to train or evaluate frameworks discussed in the survey. Benchmark
 * [Android in the Wild: A Large-Scale Dataset for Android Device Control](https://arxiv.org/abs/2307.10088) — [dataset](https://github.com/google-research/google-research/tree/master/android_in_the_wild) (2023)
 * [OSWorld: Benchmarking Multimodal Agents for Open-Ended Tasks in Real Computer Environments](https://arxiv.org/abs/2404.07972) — [environment and data](https://github.com/xlang-ai/OSWorld) (2024)
 * [AgentTrek: Agent Trajectory Synthesis via Guiding Replay with Web Tutorials](https://arxiv.org/abs/2412.09605) — [project page](https://agenttrek.github.io/) (2024)
+* [TickCUA: A Real-Time Computer-Use Agent with 0.2M Parameters](https://arxiv.org/abs/2612.44286) — [dataset](https://huggingface.co/datasets/sungguk/TickCUA-Boards) (2026)
 
 ### Long Video
 
