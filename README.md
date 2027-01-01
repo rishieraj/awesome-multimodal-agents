@@ -716,6 +716,7 @@ Research trajectories highlighted by the survey (§11):
 | MLVU | Long-form video | Multi-task long-video accuracy | [MLVU: Benchmarking Multi-task Long Video Understanding](https://arxiv.org/abs/2406.04264) |
 | LVBench | Long-form video | Extreme long-video accuracy | [LVBench: An Extreme Long Video Understanding Benchmark](https://arxiv.org/abs/2406.08035) |
 | NExT-QA | Video reasoning | Causal and temporal QA accuracy | [NExT-QA: Next Phase of Question-Answering to Explaining Temporal Actions](https://arxiv.org/abs/2105.08276) |
+| GameplayQA | Egocentric gameplay video | Multiple-choice accuracy | [GameplayQA: A Benchmarking Framework for Decision-Dense POV-Synced Multi-Video Understanding of 3D Virtual Agents](https://arxiv.org/abs/2603.24329) |
 | MagicBrush | Image editing | CLIP-based and human evaluation | [MagicBrush: A Manually Annotated Dataset for Instruction-Guided Image Editing](https://arxiv.org/abs/2306.10012) |
 | T2I-CompBench++ | Compositional T2I | Compositional generation score | [T2I-CompBench++: An Enhanced and Comprehensive Benchmark for Compositional Text-to-image Generation](https://arxiv.org/abs/2307.06350) |
 | MovieBench | Long video generation | Character consistency, multi-scene coherence | [MovieBench: A Hierarchical Movie Level Dataset for Long Video Generation](https://arxiv.org/abs/2411.15262) |
